@@ -1,0 +1,4 @@
+free connections/day: median=2 mean=2.77 p90=6 p95=8 p99=15 max=793
+free connections/month: median=3 mean=11.41 p90=27 p95=48 p99=122 max=4041
+free (user,day) total=7245516
+unique active free users=1275196

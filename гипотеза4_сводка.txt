@@ -1,0 +1,25 @@
+Папок инцидентов: 787
+Обработано архивов: 844
+Всего строк с [error]: 8323982
+Компоненты:
+  app/dns 8074977
+  proxy/tun 99397
+  transport/internet/reality 9100
+Классы ошибок (строк):
+  dns_flood 7784936 (93.52%)
+  dns_pending_request 290041 (3.48%)
+  reality_handshake 149608 (1.80%)
+  conn_refused 96341 (1.16%)
+  runtimeout 2033 (0.02%)
+  other 925 (0.01%)
+  op_aborted 84 (0.00%)
+  net_unreachable 14 (0.00%)
+Инцидентов по классам:
+  conn_refused 611
+  dns_pending_request 392
+  other 73
+  dns_flood 621
+  runtimeout 30
+  op_aborted 4
+  reality_handshake 9
+  net_unreachable 2
